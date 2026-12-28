@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doug Hyun Kim | Purdue University</title>
+  <meta name="description" content="Doug Hyun Kim is a Ph.D. student in Electrical and Computer Engineering at Purdue University working on AI accelerators, In-Memory Computing, and memory design.">
+  <link rel="canonical" href="https://doughyunk.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://doughyunk.github.io/">
+  <meta property="og:title" content="Doug Hyun Kim | Purdue University">
+  <meta property="og:description" content="Ph.D. student in Electrical and Computer Engineering at Purdue University working on AI accelerators, In-Memory Computing, and memory design.">
+  <meta property="og:image" content="https://doughyunk.github.io/assets/doug-hyun-kim.jpg">
+  <meta property="og:image:alt" content="Portrait of Doug Hyun Kim">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Doug Hyun Kim",
+    "url": "https://doughyunk.github.io/",
+    "image": "https://doughyunk.github.io/assets/doug-hyun-kim.jpg",
+    "jobTitle": "Ph.D. Student",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Purdue University" },
+    "sameAs": ["https://www.linkedin.com/in/doug-hyun-kim-8aa5421a5/", "https://github.com/doughyunk"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a class="site-name" href="#about">Doug Hyun Kim</a>
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="assets/Doug_Hyun_Kim_CV.pdf">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="about" class="about">
+      <div>
+        <h1>Doug Hyun Kim</h1>
+        <p class="role">Ph.D. Student, Electrical and Computer Engineering<br>Purdue University</p>
+        <p>I am a Ph.D. student in the <a href="https://engineering.purdue.edu/ICDL">Integrated Circuits and Devices Lab</a> at Purdue University, advised by Dr. Sumeet Kumar Gupta. My research focuses on hardware-software co-design of accurate and energy-efficient AI accelerators. My emphasis is on in-memory computing (IMC), memory design, and cross-layer modeling of hardware non-idealities for deep neural network (DNN) and large language model (LLM) inference.</p>
+        <p>I am also interested in circuit-to-system co-optimization for CMOS and emerging memory technologies.</p>
+        <ul class="links">
+          <li><a href="mailto:kim4802@purdue.edu">kim4802@purdue.edu</a></li>
+          <li><a href="assets/Doug_Hyun_Kim_CV.pdf">CV (PDF)</a></li>
+          <li><a href="https://www.linkedin.com/in/doug-hyun-kim-8aa5421a5/">LinkedIn</a></li>
+          <li><a href="https://github.com/doughyunk">GitHub</a></li>
+        </ul>
+      </div>
+      <img class="portrait" src="assets/doug-hyun-kim.jpg" width="480" height="600" alt="Portrait of Doug Hyun Kim">
+    </section>
+
+    <section aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <dl class="rows">
+        <div><dt>2026</dt><dd>Our paper on STTATIC was accepted at DATE 2027.</dd></div>
+        <div><dt>Summer 2026</dt><dd>I was a Global Intern in the Future Memory Research Lab at SK hynix.</dd></div>
+        <div><dt>2026</dt><dd>I was selected as a DAC Young Fellow at DAC 2026.</dd></div>
+        <div><dt>2026</dt><dd>Our paper on SCION was published at ASP-DAC 2026.</dd></div>
+      </dl>
+    </section>
+
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+
+      <article>
+        <h3>SCION: simulation framework for charge-based IMC</h3>
+        <p>SPICE is too slow for DNN-level evaluation. I built a PyTorch framework that propagates charge-based IMC non-idealities and noise to DNN accuracy. Its array model predicts the IMC output within 1% of post-layout SPICE at more than 10,000× the speed.</p>
+        <p>I also proposed alternate column enablement (ACE) to mitigate inter-column coupling. ACE restores near-software ResNet-50 and ViT-Small accuracy on CIFAR-100 under nominal conditions. It keeps higher accuracy than ground shielding under ADC noise and supply voltage scaling.&nbsp;<a href="#pub-scion" aria-label="[1] SCION paper">[1]</a></p>
+        <figure>
+          <a href="assets/scion-framework.png"><img src="assets/scion-framework.png" width="1600" height="844" loading="lazy" alt="SCION framework. A PyTorch-based model of non-ideal charge IMC takes memory arrays, array parameters and parasitic capacitances. Its non-ideal voltages pass through an ADC with noise to a DNN simulator that gives the non-ideal inference accuracy."></a>
+          <figcaption>Overview of SCION. Select the figure to enlarge it. © 2026 IEEE. Reprinted from D. H. Kim, A. Malhotra, and S. K. Gupta, ASP-DAC 2026, Fig. 2(a). <a href="https://doi.org/10.1109/ASP-DAC66049.2026.11420635" aria-label="DOI of the SCION paper, source of the figure">DOI</a></figcaption>
+        </figure>
+      </article>
+
+      <article>
+        <h3>STTATIC: STT-MRAM based charge-domain IMC</h3>
+        <p>STTATIC is a collaborative work on charge-domain IMC using STT-MRAM. I built the PyTorch evaluation framework, which covers the array solver and DNN/LLM inference. I also proposed a look-up-table approach to bring HSPICE-simulated bitcell voltages into the solver.&nbsp;<a href="#pub-sttatic" aria-label="[2] STTATIC paper">[2]</a></p>
+      </article>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <ol class="pubs" role="list">
+        <li id="pub-scion">
+          <strong>Doug Hyun Kim</strong>, Akul Malhotra, and Sumeet Kumar Gupta, “SCION: A Comprehensive Simulation Framework for Charge-based In-Memory Computing for Rapid Evaluation of Hardware Non-Idealities and DNN Accuracy,” <em>2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC)</em>, pp. 829–836, 2026. <a href="https://doi.org/10.1109/ASP-DAC66049.2026.11420635" aria-label="DOI of the SCION paper">DOI</a>
+        </li>
+        <li id="pub-sttatic">
+          Imtiaz Ahmed, <strong>Doug Hyun Kim</strong>, and Sumeet Kumar Gupta, “STTATIC: STT-MRAM based Robust Charge-domain In-Memory Computing for Deep Neural Networks,” <em>Design, Automation and Test in Europe (DATE)</em>, 2027, accepted.
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>SK hynix, Future Technology Research Institute</h3>
+          <p class="when">Jun 2026 – Aug 2026</p>
+        </div>
+        <p class="sub">Global Intern, Future Memory Research Lab, Icheon, South Korea</p>
+        <ul>
+          <li>Developed a cross-layer framework that covers SRAM, eDRAM/DRAM, and emerging-memory designs to compare memory technologies for IMC at the workload level. It links DNN accuracy requirements to circuit and device improvement targets.</li>
+          <li>Mapped the computation-error budget of an emerging-memory IMC design to signal range, device variation, and readout noise. This turned DNN accuracy requirements into circuit and device specs.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Integrated Circuits and Devices Lab, Purdue University</h3>
+          <p class="when">Aug 2024 – Present</p>
+        </div>
+        <p class="sub">Graduate Research Assistant, advised by Dr. Sumeet Kumar Gupta</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Purdue University</h3>
+          <p class="when">Aug 2024 – Present</p>
+        </div>
+        <p class="sub">Ph.D. in Electrical and Computer Engineering, West Lafayette, IN</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Hongik University</h3>
+          <p class="when">Mar 2017 – Feb 2024</p>
+        </div>
+        <p class="sub">B.S. in Electronic and Electrical Engineering, Seoul, South Korea</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="honors-title">
+      <h2 id="honors-title">Honors and Presentations</h2>
+      <dl class="rows">
+        <div><dt>2026</dt><dd>DAC Young Fellow, Design Automation Conference</dd></div>
+        <div><dt>2026, 2025</dt><dd>Presenter, SRC/DARPA JUMP 2.0 CoCoSys Annual Review</dd></div>
+        <div><dt>2023, 2022</dt><dd>Academic Excellence Scholarship, Hongik University</dd></div>
+        <div><dt>2022</dt><dd>Undergraduate Research Assistant Scholarship, Hongik University</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Last updated December 2026</p>
+  </footer>
+</body>
+</html>
