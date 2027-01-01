@@ -6,6 +6,7 @@ Personal homepage of Doug Hyun Kim, served by GitHub Pages from the `main` branc
 - `styles.css`: layout and colors
 - `assets/`: portrait, SCION figure, CV, icon
 - `assets/fonts/`: Open Sans, cut down to Latin characters
+- `google619f2f1136097ebc.html`: Google Search Console ownership file, keep it
 
 There is no build step. Open `index.html` in a browser to preview a change.
 
